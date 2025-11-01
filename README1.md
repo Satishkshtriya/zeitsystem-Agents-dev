@@ -19,19 +19,7 @@ A Python application that solves mathematical expressions using separate tools a
 - OpenAI API key
 - Windows OS
 
-### Installation
-
-1. Clone/create project:
-```powershell
-mkdir pet_patient_summary
-cd pet_patient_summary
-```
-
-2. Install dependencies:
-```powershell
-pip install python-dotenv openai
-```
-
+ 
 3. Create `.env` file:
 ```
 OPENAI_API_KEY=your_openai_api_key_here
@@ -40,7 +28,7 @@ OPENAI_API_KEY=your_openai_api_key_here
 ## Project Structure
 
 ```
-pet_patient_summary/
+Agents_dev/
 ├── test1.py          # Main application code
 ├── .env             # Environment configuration
 └── README.md        # Documentation
@@ -137,5 +125,6 @@ The application handles:
 - Keep OpenAI API key secure
 - Don't commit `.env` file
 - Use environment variables in production
+
 
  
